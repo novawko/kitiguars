@@ -758,13 +758,6 @@ p:last-child {
   overflow-y: auto;
 }
 
-/* Forms */
-.cd-form-background {
-  background-position: center;
-  background-size: cover;
-  min-height: 150px;
-}
-
 /* Makes sure your text formatting is preserved from the sheet */
 /* Best for large areas like notes */
 .cd-text-pre {
@@ -871,4 +864,27 @@ img[src=""] {
 .tooltip.bs-tooltip-right .arrow::before, 
 .tooltip.bs-tooltip-auto[x-placement^="right"] .arrow::before {
   border-right-color: #2c3e50 !important;
+}
+
+
+/* ============================================================= */
+/* Phones
+/* ============================================================= */
+@media only screen and (max-width: 600px) {
+
+.navbar-nav {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 1rem;
+}
+
+/* Dropdowns */
+.dropdown:hover .dropdown-menu, .dropdown-menu:hover {
+    position: absolute !important;
+    margin-top: 0;
+    right: auto;
+    width: auto;
+}
+
 }
